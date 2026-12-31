@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-2.0-only
+ccflags-y += -O3 -mno-global-merge
+
+obj-$(CONFIG_LZ4_COMPRESS) += lz4_compress.o
+obj-$(CONFIG_LZ4HC_COMPRESS) += lz4hc_compress.o
+obj-$(CONFIG_LZ4_DECOMPRESS) += lz4_decompress.o
+
+# op13 perf: NEON decompression (tools/perf_tune.py)
+ifeq ($(CONFIG_ARM64)$(CONFIG_KERNEL_MODE_NEON),yy)
+obj-$(CONFIG_LZ4_DECOMPRESS) += lz4armv8/lz4armv8.o
+endif

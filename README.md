@@ -4,13 +4,13 @@ A port of Google's Android Common Kernel **6.18** to the **realme GT8** (RMX6699
 
 The port stands on the **OnePlus 13 · Linux 6.18** port by [palazik](https://github.com/palazik/op13_kernel_6.18), with [walunt236](https://github.com/walunt236/op13_kernel_6.18)'s performance tuning and [JlANBA (Shaosu)](https://github.com/JlANBA/op13_hmbird_II_6.18)'s HMBird II kernel work — see [CREDITS.md](CREDITS.md) and [README-op13-upstream.md](README-op13-upstream.md) for what each of them did. This repository adapts that work to the GT8 and adds the GT8-specific bring-up: device configuration, touch/display driver selection, the charging (UFCS/SVOOC) switch fix, and the flashable HMBird userspace module.
 
-|                  |                                                                                                                           |
-| :--------------- | :------------------------------------------------------------------------------------------------------------------------ |
-| **Device**       | realme GT8 (RMX6699)                                                                                                      |
-| **Kernel**       | ACK `android17-6.18-lts` at 6.18.70 (`6.18.70-puqian`), built with LLVM 22                                                |
-| **Root**         | Official [KernelSU](https://github.com/tiann/KernelSU) as an LKM (`kernelsu.ko`, patched into `init_boot` by the AK3 zip) |
-| **Scheduler**    | Qualcomm WALT + `sched_assist`, with the HMBird II (`sched_ext`) driver and its userspace module                          |
-| **Release zips** | `AnyKernel3-rmx6699-6.18.70-testNN-LKM-SukiSUNova.zip`                                                                    |
+| | |
+|:--|:--|
+| **Device** | realme GT8 (RMX6699) |
+| **Kernel** | ACK `android17-6.18-lts` at 6.18.70 (`6.18.70-puqian`), built with LLVM 22 |
+| **Root** | Official [KernelSU](https://github.com/tiann/KernelSU) as an LKM (`kernelsu.ko`, patched into `init_boot` by the AK3 zip) |
+| **Scheduler** | Qualcomm WALT + `sched_assist`, with the HMBird II (`sched_ext`) driver and its userspace module |
+| **Release zips** | `AnyKernel3-rmx6699-6.18.70-testNN-LKM-SukiSUNova.zip` |
 
 ## What this port adds on top of the upstream work
 
