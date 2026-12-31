@@ -1,0 +1,15 @@
+# build outputs
+out/
+toolchain/
+*.log
+
+# kernel build artifacts that may appear in the source trees
+*.o
+*.ko
+*.a
+*.mod
+*.mod.c
+.*.cmd
+modules.order
+Module.symvers
+.tmp_versions/
